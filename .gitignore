@@ -1,0 +1,26 @@
+# Python / uv
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info
+
+# Anything machine-specific stays in the data folder, never here. Just in case:
+mcp-servers.json
+config.json
+env.sh
+chat.ps1
+chat.cmd
+chat.sh
+output/
+ollama-models/
+uv-cache/
+uv-python/
+uv-tools/
+uv-tools-bin/
+*.gguf
+*.safetensors
+*.mid
+*.midi
