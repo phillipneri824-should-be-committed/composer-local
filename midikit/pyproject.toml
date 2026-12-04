@@ -1,0 +1,29 @@
+[project]
+name = "midikit"
+version = "0.1.0"
+description = "Theory-aware MIDI helpers (modal shift, harmonize, chords, melody) + MCP server for local LLMs"
+readme = "README.md"
+license = "CC0-1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3.0",
+    "mido>=1.3.3",
+    "music21>=10.5.2",
+    "pretty-midi>=0.2.11.post0",
+]
+
+[project.scripts]
+midikit = "midikit.cli:main"
+midikit-mcp = "midikit.server:main"
+midikit-setup = "midikit.setup_wizard:main"
+midikit-ask = "midikit.agent:ask_main"
+midikit-compare = "midikit.agent:compare_main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
